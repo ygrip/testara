@@ -130,6 +130,7 @@
     <module>testara-validation</module>
     <module>testara-api</module>
     <module>testara-cucumber</module>
+    <module>testara-varar</module>
     <module>testara-reporter</module>
     <module>testara-reporter-plugin</module>
     <module>testara-ui</module>
@@ -245,6 +246,11 @@
       <dependency>
         <groupId>io.github.ygrip</groupId>
         <artifactId>testara-cucumber</artifactId>
+        <version>${project.parent.version}</version>
+      </dependency>
+      <dependency>
+        <groupId>io.github.ygrip</groupId>
+        <artifactId>testara-varar</artifactId>
         <version>${project.parent.version}</version>
       </dependency>
       <dependency>
