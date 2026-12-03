@@ -16,7 +16,7 @@ Testara is a modular test automation framework built on Java 21 that provides a 
 - **Streaming** — Kafka producer/consumer testing with Reactor Kafka
 - **Elasticsearch** — Search index validation and querying
 - **Security** — SSH/remote command execution via SSHJ
-- **BDD** — Cucumber 7 step definitions with a custom ObjectFactory and scope isolation
+- **BDD** — Cucumber 7 step definitions with a custom ObjectFactory and scope isolation; experimental Varar Markdown oath integration
 - **JUnit 5** — Custom TestEngine with parallel execution support
 - **Reporting** — Maven plugin generating HTML test reports with Thymeleaf templates
 - **Spring Integration** — Optional Spring Boot auto-configuration and bean scoping
@@ -42,6 +42,7 @@ Testara is a modular test automation framework built on Java 21 that provides a 
 | `testara-elastic` | Elasticsearch testing | — |
 | `testara-security` | SSH and remote execution | — |
 | `testara-cucumber` | Cucumber BDD integration | — |
+| `testara-varar` | Experimental Markdown-native BDD integration (JUnit 6) | [Documentation](testara-varar/README.md) |
 | `testara-junit5` | JUnit 5 TestEngine | — |
 | `testara-spring` | Spring Boot auto-configuration | — |
 | `testara-properties` | External config from Consul and Vault | — |
